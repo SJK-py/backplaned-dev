@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+.pytest_cache/
+
+# Environment and secrets
+.env
+*.pem
+*.key
+
+# Generated runtime data
+agent_state/
+proxyfiles/
+.test_proxyfiles/
+
+# Credentials persisted by the SDK on first run
+**/credentials.json
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
